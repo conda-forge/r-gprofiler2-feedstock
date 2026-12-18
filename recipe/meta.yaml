@@ -3,7 +3,7 @@
 
 package:
   name: r-gprofiler2
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: f1d1d523bf19975ea9bdc2d471c651e11a63911188f3c31a8c852335e96bb042
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
